@@ -98,9 +98,7 @@ All metrics were benchmarked using local inference profiling and context token t
 
 ---
 
-## 🎯 Mapping to Knit Internship Problem 05
-
-This repository directly solves every core challenge outlined in **Knit Internship Problem 05 ("Memory, Context and Knowledge")**:
+core challenge this repository directly solves:
 
 * **Context Windows & Token Limits**: Modules 2 & 7 (KV Cache, Lossless Regex Cleaning).
 * **Short-Term vs. Long-Term Memory**: Module 6 (Short-term thread buffer vs. Mem0 Multi-Tier LTM).
